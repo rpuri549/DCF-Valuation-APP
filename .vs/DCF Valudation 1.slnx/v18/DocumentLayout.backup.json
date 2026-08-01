@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|c:\\users\\purir\\source\\repos\\dcf valudation 1\\dcf valudation 1\\frmmyvaluations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmmyvaluations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|c:\\users\\purir\\source\\repos\\dcf valudation 1\\dcf valudation 1\\frmmyvaluations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmmyvaluations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\dcf valudation 1\\frmvaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmvaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\dcf valudation 1\\frmvaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmvaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\dcf valudation 1\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\dcf valudation 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|c:\\users\\purir\\source\\repos\\dcf valudation 1\\dcf valudation 1\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F55460E-7BBA-4019-89A4-1EE1ED753521}|DCF Valudation 1\\DCF Valudation 1.csproj|solutionrelative:dcf valudation 1\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\Program.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\Program.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\Program.cs",
+              "RelativeToolTip": "DCF Valudation 1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T15:51:19.652Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmvaluation.cs",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmvaluation.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmvaluation.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmvaluation.cs",
+              "RelativeToolTip": "DCF Valudation 1\\frmvaluation.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAmwCQBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T14:53:44.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmmyvaluations.cs",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmmyvaluations.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmmyvaluations.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmmyvaluations.cs",
+              "RelativeToolTip": "DCF Valudation 1\\frmmyvaluations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:48:49.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmmyvaluations.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmmyvaluations.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmmyvaluations.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmmyvaluations.cs [Design]",
+              "RelativeToolTip": "DCF Valudation 1\\frmmyvaluations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:47:21.66Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmsplash.cs",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmsplash.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmsplash.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmsplash.cs",
+              "RelativeToolTip": "DCF Valudation 1\\frmsplash.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T16:00:58.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmvaluation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmvaluation.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmvaluation.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmvaluation.cs [Design]",
+              "RelativeToolTip": "DCF Valudation 1\\frmvaluation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T14:44:02.339Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmsplash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmsplash.cs",
+              "RelativeDocumentMoniker": "DCF Valudation 1\\frmsplash.cs",
+              "ToolTip": "C:\\Users\\purir\\source\\repos\\DCF Valudation 1\\DCF Valudation 1\\frmsplash.cs [Design]",
+              "RelativeToolTip": "DCF Valudation 1\\frmsplash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T14:54:43.117Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
